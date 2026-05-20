@@ -1,0 +1,8 @@
+{
+  "name": "Remix: TaskFlow Kotlin Simulator",
+  "description": "An interactive Android emulator running TaskFlow, with MVVM structure, Room DB, JWT login with DataStore, and full Kotlin source code inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
